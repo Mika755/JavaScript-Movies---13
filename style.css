@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin:50px;
+    background-color:rgb(37, 35, 34);
+
+}
+
+.b2{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(24, 24, 24);
+    border-radius: 20px;
+    padding:20px;
+    width:1000px;
+} 
+
+input{
+    height:50px;
+    width:200px;
+    border-radius: 10px;
+}
+
+#search{
+    height:55px;
+    width:150px;
+}
+
+img{
+    height:200px;
+    margin: 5px;
+}
+
+p, h3{
+    color:white;
+}
+
+#filmer {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+#filmer1 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
