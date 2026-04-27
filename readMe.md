@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">Filmer API oppgave</h1>
     <h3>
-      <a href="#">Lenke til prosjektet </a>
+      <a href="https://mika755.github.io/JavaScript-Movies---13/">Lenke til prosjektet </a>
 
     </h3>
 </div>
